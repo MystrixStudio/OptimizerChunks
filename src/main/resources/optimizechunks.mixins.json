@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.optimizechunks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MobEntityAiMixin",
+    "ServerWorldEntityTickMixin",
+    "SpawnHelperMixin",
+    "ServerWorldSpawnMixin",
+    "ItemEntityAccess",
+    "ItemEntityInvoker",
+    "ExperienceOrbEntityInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

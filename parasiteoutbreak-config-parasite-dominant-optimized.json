@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 2,
+  "combat": {
+    "globalHealthMultiplier": 1.0,
+    "globalDamageMultiplier": 1.15
+  },
+  "replacement": {
+    "enabled": true,
+    "hostileChance": 0.9,
+    "passiveChance": 0.65,
+    "illagerChance": 0.15,
+    "replaceTamed": false,
+    "replaceNamed": false,
+    "replaceVillagers": false,
+    "replaceSpawnerMobs": true,
+    "replacePassengers": false,
+    "replaceLeashed": false,
+    "maxOperationsPerTick": 128,
+    "maxPendingOperations": 32768
+  },
+  "ecology": {
+    "directSpawning": true,
+    "directOnlyReserve": 0.18,
+    "groupPriority": {
+      "CORE": 1.35,
+      "ANIMAL": 1.5,
+      "ILLAGER": 1.1,
+      "SPECIAL": 1.2,
+      "ELITE": 1.1,
+      "SUMMON": 1.0
+    },
+    "illagerSurfaceOnly": true,
+    "phantomInsomniaEnabled": false,
+    "phantomInsomniaMinimumRestTicks": 72000
+  },
+  "performance": {
+    "populationBaseCost": 192,
+    "populationCostPerPlayer": 30,
+    "populationHardCost": 4200,
+    "localPopulationRadius": 80.0,
+    "localPopulationSoftCost": 96,
+    "maxTargetScansPerTick": 112,
+    "maxPathRequestsPerTick": 224,
+    "maxProjectileSpawnsPerTick": 144,
+    "maxDirectSpawnsPerTick": 20,
+    "adaptiveMsptThrottle": true,
+    "msptGreenMax": 35.0,
+    "msptYellowMax": 42.0,
+    "msptOrangeMax": 47.0,
+    "msptGreenDirectSpawnFactor": 1.0,
+    "msptYellowDirectSpawnFactor": 0.82,
+    "msptOrangeDirectSpawnFactor": 0.58,
+    "msptRedDirectSpawnFactor": 0.3,
+    "msptGreenReplacementWorkFactor": 1.0,
+    "msptYellowReplacementWorkFactor": 0.97,
+    "msptOrangeReplacementWorkFactor": 0.8,
+    "msptRedReplacementWorkFactor": 0.5,
+    "msptUnhealthyBuckets": 2,
+    "msptRecoveryBuckets": 12,
+    "msptRecoveryMargin": 2.5,
+    "msptRecoveryRampBuckets": 12,
+    "aiLodEnabled": true,
+    "aiLodFullRadius": 48.0,
+    "aiLodCombatLiteRadius": 88.0,
+    "aiLodBackgroundRadius": 144.0,
+    "aiLodFullRecheckTicks": 10,
+    "aiLodCombatLiteRecheckTicks": 20,
+    "aiLodBackgroundRecheckTicks": 60,
+    "aiLodDormantRecheckTicks": 100,
+    "aiLodCombatGraceTicks": 100,
+    "spiderChildNearbyCap": 8,
+    "pillagerMiniRaidLocalCap": 6,
+    "evokerVexLocalCap": 8,
+    "ravagerSummonLocalCap": 8
+  },
+  "diagnostics": {
+    "enabled": false,
+    "rollingWindowMinutes": 10,
+    "autoIncidentCapture": false,
+    "incidentMsptThreshold": 55.0,
+    "incidentConsecutiveTicks": 4,
+    "incidentPreWindowSeconds": 120,
+    "incidentPostWindowSeconds": 120,
+    "keepReports": 20
+  },
+  "entities": {
+    "parasite_chaoshack": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_chicken": {
+      "enabled": true,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": true,
+      "directPriority": 20.0,
+      "replacement": true,
+      "replacementPriority": 20.0,
+      "populationCostOverride": 0
+    },
+    "parasite_cow": {
+      "enabled": true,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": true,
+      "directPriority": 20.0,
+      "replacement": true,
+      "replacementPriority": 20.0,
+      "populationCostOverride": 0
+    },
+    "parasite_creeper": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_dreamdud": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_echoglitch": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_enderman": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_essenceleech": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_evoker": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_horse": {
+      "enabled": true,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": true,
+      "directPriority": 20.0,
+      "replacement": true,
+      "replacementPriority": 20.0,
+      "populationCostOverride": 0
+    },
+    "parasite_illusilame": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_mindmush": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_phantom": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_pig": {
+      "enabled": true,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": true,
+      "directPriority": 20.0,
+      "replacement": true,
+      "replacementPriority": 20.0,
+      "populationCostOverride": 0
+    },
+    "parasite_pillager": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_ravager": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_shadows": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_sheep": {
+      "enabled": true,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": true,
+      "directPriority": 20.0,
+      "replacement": true,
+      "replacementPriority": 20.0,
+      "populationCostOverride": 0
+    },
+    "parasite_skeleton": {
+      "enabled": true,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": true,
+      "directPriority": 20.0,
+      "replacement": true,
+      "replacementPriority": 20.0,
+      "populationCostOverride": 0
+    },
+    "parasite_soulsludge": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_spider": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_spider_small": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_vex": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_villager": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_vindicator": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_voidlurker": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_voidvex": {
+      "enabled": false,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": false,
+      "directPriority": 0.0,
+      "replacement": false,
+      "replacementPriority": 0.0,
+      "populationCostOverride": 0
+    },
+    "parasite_zombie": {
+      "enabled": true,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 1.0,
+      "directSpawn": true,
+      "directPriority": 20.0,
+      "replacement": true,
+      "replacementPriority": 20.0,
+      "populationCostOverride": 0
+    }
+  }
+}

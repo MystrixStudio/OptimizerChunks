@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "optimizechunks",
+  "version": "${version}",
+  "name": "OptimizeChunks Entity Governor",
+  "description": "Adaptive server-side mob AI, high-presence spawn compatibility, density budgets and safe pressure-adaptive item/XP merging for Fabric 1.21.1.",
+  "authors": ["Greto"],
+  "license": "CC0-1.0",
+  "icon": "assets/optimizechunks/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.optimizechunks.OptimizeChunks"]
+  },
+  "mixins": ["optimizechunks.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

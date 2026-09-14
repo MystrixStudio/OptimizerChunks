@@ -1,0 +1,330 @@
+{
+  "enabled": true,
+  "automaticSafeProfile": true,
+  "performance": {
+    "pressureMspt": 36.0,
+    "criticalMspt": 46.0,
+    "emergencyMspt": 58.0,
+    "recoveryMarginMspt": 4.0,
+    "recoveryTicks": 200,
+    "ewmaAlpha": 0.12,
+    "softTickBudgetEnabled": true,
+    "softTickBudgetMs": 40.0,
+    "entityPressureEnabled": true,
+    "pressureEntityCount": 3000,
+    "criticalEntityCount": 4000,
+    "emergencyEntityCount": 5000,
+    "pressureItemCount": 250,
+    "criticalItemCount": 500,
+    "emergencyItemCount": 800
+  },
+  "ai": {
+    "enabled": true,
+    "distanceCheckIntervalTicks": 10,
+    "nearDistance": 48.0,
+    "mediumDistance": 80.0,
+    "farDistance": 112.0,
+    "newMobGraceTicks": 200,
+    "maxConsecutiveBudgetSkips": 16,
+    "protectNamed": true,
+    "protectPersistent": true,
+    "protectTamed": true,
+    "protectVillagers": true,
+    "protectLeashed": true,
+    "protectVehiclesAndPassengers": true,
+    "protectCombat": true,
+    "normal": {
+      "near": 1,
+      "medium": 1,
+      "far": 1,
+      "veryFar": 1
+    },
+    "pressure": {
+      "near": 1,
+      "medium": 2,
+      "far": 3,
+      "veryFar": 5
+    },
+    "critical": {
+      "near": 1,
+      "medium": 2,
+      "far": 4,
+      "veryFar": 7
+    },
+    "emergency": {
+      "near": 1,
+      "medium": 3,
+      "far": 6,
+      "veryFar": 10
+    }
+  },
+  "dormancy": {
+    "enabled": true,
+    "distanceCheckIntervalTicks": 20,
+    "playerRange": 64.0,
+    "newMobGraceTicks": 200,
+    "normalInterval": 1,
+    "pressureInterval": 2,
+    "criticalInterval": 4,
+    "emergencyInterval": 8,
+    "applyToModdedMobs": true,
+    "protectNamed": true,
+    "protectPersistent": true,
+    "protectTamed": true,
+    "protectVillagers": true,
+    "protectLeashed": true,
+    "protectVehiclesAndPassengers": true,
+    "protectCombat": true,
+    "protectBosses": true
+  },
+  "spawning": {
+    "enabled": true,
+    "blockAllNaturalSpawning": false,
+    "blockNaturalMonsters": false,
+    "blockNaturalPeaceful": false,
+    "normal": {
+      "monster": 2,
+      "creature": 1,
+      "ambient": 4,
+      "axolotls": 4,
+      "undergroundWaterCreature": 4,
+      "waterCreature": 3,
+      "waterAmbient": 5
+    },
+    "pressure": {
+      "monster": 3,
+      "creature": 1,
+      "ambient": 6,
+      "axolotls": 6,
+      "undergroundWaterCreature": 6,
+      "waterCreature": 4,
+      "waterAmbient": 7
+    },
+    "critical": {
+      "monster": 5,
+      "creature": 1,
+      "ambient": 8,
+      "axolotls": 8,
+      "undergroundWaterCreature": 8,
+      "waterCreature": 6,
+      "waterAmbient": 10
+    },
+    "emergency": {
+      "monster": 8,
+      "creature": 1,
+      "ambient": 12,
+      "axolotls": 12,
+      "undergroundWaterCreature": 12,
+      "waterCreature": 8,
+      "waterAmbient": 14
+    }
+  },
+  "entityLimits": {
+    "enabled": true,
+    "snapshotIntervalTicks": 20,
+    "dynamic": true,
+    "normalMultiplier": 1.0,
+    "pressureMultiplier": 0.9,
+    "criticalMultiplier": 0.78,
+    "emergencyMultiplier": 0.65,
+    "animalMultiplierFloor": 1.0,
+    "applyToModdedMobs": true,
+    "animalsIgnoreGeneralMobCap": true,
+    "protectNamed": true,
+    "protectPersistent": true,
+    "protectTamed": true,
+    "protectBosses": true,
+    "playerRadius": 128.0,
+    "perPlayer": {
+      "total": 0,
+      "mobs": 0,
+      "monsters": 0,
+      "animals": 0,
+      "ambient": 0,
+      "water": 0,
+      "items": 0,
+      "experienceOrbs": 0,
+      "projectiles": 0,
+      "misc": 0
+    },
+    "chunk": {
+      "total": 0,
+      "mobs": 96,
+      "monsters": 52,
+      "animals": 72,
+      "ambient": 16,
+      "water": 24,
+      "items": 0,
+      "experienceOrbs": 0,
+      "projectiles": 0,
+      "misc": 0
+    },
+    "world": {
+      "total": 0,
+      "mobs": 0,
+      "monsters": 0,
+      "animals": 0,
+      "ambient": 0,
+      "water": 0,
+      "items": 0,
+      "experienceOrbs": 0,
+      "projectiles": 0,
+      "misc": 0
+    },
+    "namespaceLimits": {
+      "minecraft": {
+        "chunk": {
+          "total": 0,
+          "mobs": 0,
+          "monsters": 24,
+          "animals": 32,
+          "ambient": 8,
+          "water": 12,
+          "items": 0,
+          "experienceOrbs": 0,
+          "projectiles": 0,
+          "misc": 0
+        },
+        "perPlayer": {
+          "total": 0,
+          "mobs": 0,
+          "monsters": 30,
+          "animals": 36,
+          "ambient": 10,
+          "water": 16,
+          "items": 0,
+          "experienceOrbs": 0,
+          "projectiles": 0,
+          "misc": 0
+        }
+      },
+      "mythicus_pa": {
+        "chunk": {
+          "total": 0,
+          "mobs": 0,
+          "monsters": 96,
+          "animals": 96,
+          "ambient": 0,
+          "water": 0,
+          "items": 0,
+          "experienceOrbs": 0,
+          "projectiles": 0,
+          "misc": 0
+        },
+        "perPlayer": {
+          "total": 0,
+          "mobs": 0,
+          "monsters": 96,
+          "animals": 96,
+          "ambient": 0,
+          "water": 0,
+          "items": 0,
+          "experienceOrbs": 0,
+          "projectiles": 0,
+          "misc": 0
+        }
+      }
+    },
+    "exemptNamespaces": [],
+    "exemptEntities": []
+  },
+  "entityMerging": {
+    "enabled": true,
+    "intervalTicks": 20,
+    "itemRadius": 2.5,
+    "experienceRadius": 3.0,
+    "minimumItemsPerChunk": 12,
+    "minimumExperienceOrbsPerChunk": 8,
+    "maxPairChecksPerChunk": 4096,
+    "maxEntitiesScannedPerWorld": 10000,
+    "itemGraceTicks": 60,
+    "ownedItemGraceTicks": 100,
+    "protectPickupDelay": true,
+    "protectCustomNamedItems": true,
+    "protectCustomDataItems": true,
+    "maxItemMergesPerWorld": 512,
+    "maxExperienceMergesPerWorld": 512,
+    "requireSameOwner": true,
+    "adaptive": true,
+    "pressureIntervalTicks": 15,
+    "criticalIntervalTicks": 10,
+    "emergencyIntervalTicks": 5,
+    "pressureRadiusMultiplier": 1.1,
+    "criticalRadiusMultiplier": 1.25,
+    "emergencyRadiusMultiplier": 1.4,
+    "pressureThresholdMultiplier": 0.85,
+    "criticalThresholdMultiplier": 0.7,
+    "emergencyThresholdMultiplier": 0.5,
+    "pressureMergeBudgetMultiplier": 1.25,
+    "criticalMergeBudgetMultiplier": 1.75,
+    "emergencyMergeBudgetMultiplier": 2.5,
+    "minimumItemsPerWorld": 48,
+    "minimumExperienceOrbsPerWorld": 24,
+    "maxWorkMsPerPass": 3.0
+  },
+  "compatibility": {
+    "optimizeModdedMobAi": true,
+    "delegateAiNamespaces": [
+      "mythicus_pa"
+    ],
+    "delegateAiEntities": [],
+    "logicalAnimalEntities": [
+      "mythicus_pa:parasite_chicken",
+      "mythicus_pa:parasite_cow",
+      "mythicus_pa:parasite_pig",
+      "mythicus_pa:parasite_sheep",
+      "mythicus_pa:parasite_horse"
+    ],
+    "netZeroReplacementNamespaces": [
+      "mythicus_pa"
+    ],
+    "netZeroReplacementProvenanceTags": [
+      "mythicus_pa:spawn_provenance=conversion_scan"
+    ],
+    "importantNamespaces": [],
+    "importantEntities": [],
+    "alwaysActiveNamespaces": [],
+    "alwaysActiveEntities": [],
+    "preserveParasiteReplacementSourceSpawning": true,
+    "preserveParasiteReplacementSourceEntityCaps": true,
+    "parasiteReplacementSourceEntities": [
+      "minecraft:zombie",
+      "minecraft:skeleton",
+      "minecraft:creeper",
+      "minecraft:spider",
+      "minecraft:enderman",
+      "minecraft:phantom",
+      "minecraft:chicken",
+      "minecraft:cow",
+      "minecraft:pig",
+      "minecraft:sheep",
+      "minecraft:horse",
+      "minecraft:villager",
+      "minecraft:pillager",
+      "minecraft:vindicator",
+      "minecraft:evoker",
+      "minecraft:ravager",
+      "minecraft:vex"
+    ],
+    "crowdScaleParasitePlayerCap": true,
+    "parasiteCrowdPlayersPerStep": 4,
+    "parasiteCrowdMultiplierPerStep": 0.25,
+    "parasiteCrowdMaxMultiplier": 4.0,
+    "parasiteSourcesBypassNaturalSpawnBlockers": true
+  },
+  "diagnostics": {
+    "logStateChanges": true,
+    "periodicSummary": false,
+    "summaryIntervalTicks": 1200
+  },
+  "tickOptimization": {
+    "enabled": true,
+    "playerIndexBucketSize": 32,
+    "normalAiPassBudget": 512,
+    "pressureAiPassBudget": 320,
+    "criticalAiPassBudget": 192,
+    "emergencyAiPassBudget": 96,
+    "protectNearBand": true,
+    "primePlayerIndexAtTickStart": true
+  }
+}

@@ -1,0 +1,9 @@
+# Distancia visual alta; la simulación real puede ser gobernada dinámicamente por ServerCore.
+# OptimizeChunks NO cambia estas claves automáticamente.
+view-distance=16
+simulation-distance=8
+
+# Recomendado con ServerCore:
+# VIEW_DISTANCE fuera de dynamic-settings (16 fijo visualmente).
+# CHUNK_TICK_DISTANCE 8 -> 5 dinámico.
+# SIMULATION_DISTANCE 8 -> 5 dinámico.
